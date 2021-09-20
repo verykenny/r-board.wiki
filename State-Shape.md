@@ -9,6 +9,7 @@
          profileImgUrl: "url.here"
       }
    },
+   loading: false,
    errors: [
          "Unauthorized",
          "Incorrect username/password combination",
