@@ -22,6 +22,9 @@ Add user to board as a BoardUser item
 
 
 ## Boards
+* `GET /api/boards/:boardId`
+Get all board items (sticky notes/todo lists) for a board
+
 * `POST /api/boards`
 Create new board
 
@@ -34,12 +37,42 @@ Delete existing board
 
 
 ## BoardUsers
-* `PUT /api/board_users/:board_userId`
-Update verified state of the BoardUser item
+* `GET /api/board_users/users/:userId`
+Get list of BoardUser items for the users boards
 
-* `DELETE /api/board_users/:board_userId`
+* `PATCH /api/board_users/:boardUserId`
+Update verified state or owner of the BoardUser item
+
+* `DELETE /api/board_users/:boardUserId`
 Delete the BoardUser item
 
 
 ## StickyNotes
-* 
+* `POST /api/sticky_notes`
+Create a sticky note
+
+* `PATCH /api/sticky_notes/:stickyNoteId`
+Update a sticky note
+
+* `DELETE /api/sticky_notes/:stickyNoteId`
+Delete a sticky note
+
+#ToDoLists
+* `POST /api/todo_lists`
+Create a todo list
+
+* `PATCH /api/todo_lists/:todoListId`
+Update a todo list
+
+# `DELETE /api/todo_lists/:todoListId`
+Delete a todo list
+
+# ToDoList Items
+* `POST /api/todo_list_items`
+Create a todo list items
+
+* `PATCH /api/todo_list_items/:todoListItemId`
+Update a todo list items
+
+# `DELETE /api/todo_list_items/:todoListItemId`
+Delete a todo list items
