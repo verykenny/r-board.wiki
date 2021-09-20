@@ -38,7 +38,7 @@ Delete existing board
 
 ## BoardUsers
 * `GET /api/board_users/users/:userId`
-Get list of BoardUser items for the users boards
+Get list of BoardUser items for the user's boards
 
 * `PATCH /api/board_users/:boardUserId`
 Update verified state or owner of the BoardUser item
