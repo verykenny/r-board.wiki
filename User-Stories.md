@@ -45,7 +45,7 @@
 * As a logged in user, I want to be able to delete my whiteboard when I don't need it anymore.
     - [ ] A link/button appears next to the name of my whiteboard on the fly-out menu on the home page
     - [ ] When clicking the link/button, a confirmation button will appear
-    - [ ] After confirming, the additional fly-out menu will disappear and the name of the whiteboard will be removed from the list of names of whiteboards on the fly-out menu.
+    - [ ] After confirming, the name of the whiteboard will be removed from the list of names of whiteboards on the fly-out menu.
 
 ## Add/Join Whiteboard
 * As a logged in user, I want to be able to search for my family and add them to my whiteboard so they can see notes I make for us.
