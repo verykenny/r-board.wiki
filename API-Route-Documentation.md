@@ -11,3 +11,7 @@ User log out
 
 * `POST /api/users`
 User sign up
+
+* `GET /api/users/:id`
+Get user whiteboards
+
