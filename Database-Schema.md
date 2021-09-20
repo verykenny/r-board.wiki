@@ -12,7 +12,7 @@
 |    Column Name   | Data Type | Details      |
 |------------------|-----------|--------------|
 | id               | integer   | not null, pk |
-| name             | string    | not null     |
+| name             | string(25)| not null     |
 | backgroundUrl    | string    | not null     |
 
 
