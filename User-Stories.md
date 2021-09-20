@@ -49,16 +49,26 @@
 
 ## Add/Join Whiteboard
 * As a logged in user, I want to be able to search for my family and add them to my whiteboard so they can see notes I make for us.
-    - [ ] 
-    - [ ]
+    - [ ] A link/button appears next to the name of my whiteboard on the fly-out menu on the home page
+    - [ ] When clicking the link/button, an additional flyout-menu will appear with a search bar
+    - [ ] After searching by either username or email address, selecting a user, and pressing submit, the name of the whiteboard is added to the list of names of white boards on the fly-out menu of the selected user.
+    - [ ] When the selected user logs in, they will see the newly added whiteboard on the list of whiteboard names
 
 * As a logged in user, I want to be able to request access to a whiteboard so that I can add notes for my family members to see.
-    - [ ] 
-    - [ ]
+    - [ ] A link/button appears on the fly-out menu on the home page
+    - [ ] When clicking the link/button, an additional flyout-menu will appear with a search bar
+    - [ ] After searching by either username or email address, selecting a user, and pressing submit, the additional fly-out menu re-renders with a list of whiteboards owned by the user.
+    - [ ] After selecting a whiteboard and pressing submit, the user's name is added to the list of requests of owners of the whiteboard.
+    - [  When an owner of the whiteboard logs in, they will see the newly added name on the list of requests
+
 
 * As a logged in user, I want to be able to see requests for access to my whiteboard so that I can approve/deny access for the right people.
-    - [ ] 
-    - [ ]
+    - [ ] A link/button appears on the fly-out menu on the home page
+    - [ ] When clicking the link/button, an additional flyout-menu will appear with a list of requests for access to my whiteboards
+    - [ ] Each request will have the option to approve or deny the request
+    - [ ] After either approving or denying the request, the request will disappear
+    - [ ] If the request is approved, the user whose information was on the request will see the name of the board from the request on their list of whiteboards
+    - [ ] If the request is denied, the user whose information was on the request will see no changes.
 
 
 ## Whiteboard Item: Post-It
