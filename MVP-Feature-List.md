@@ -17,7 +17,7 @@
 * Logged in users can request to join whiteboards managed by other users.
 * Logged in users can view and update items on whiteboards managed by others if they have accepted their invitation/request.
 
-## Whiteboard Item: Post-It
+## Whiteboard Item: Sticky Note
 * Users can create and add a post-it to one of their whiteboards.
 * Users can update a post-it on one of their whiteboards.
 * Users can delete a post-it from one of their whiteboards.
