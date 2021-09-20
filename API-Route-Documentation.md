@@ -69,10 +69,10 @@ Delete a todo list
 
 ## ToDoList Items
 * `POST /api/todo_list_items`
-Create a todo list items
+Create a todo list item
 
 * `PATCH /api/todo_list_items/:todoListItemId`
-Update a todo list items
+Update a todo list item
 
 * `DELETE /api/todo_list_items/:todoListItemId`
-Delete a todo list items
+Delete a todo list item
