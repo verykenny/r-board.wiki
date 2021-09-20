@@ -15,3 +15,13 @@ User sign up
 * `GET /api/users/:id`
 Get user whiteboards
 
+
+## Boards
+* `POST /api/boards`
+Create new board
+
+* `PUT /api/boards/:boardId`
+Update existing board
+
+
+
