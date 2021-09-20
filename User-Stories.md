@@ -71,22 +71,28 @@
     - [ ] If the request is denied, the user whose information was on the request will see no changes.
 
 
-## Whiteboard Item: Post-It
-* As a logged in user, I want to be able to create a quick post-it note for my whiteboard so that we can keep track of the babysitter's number.
-    - [ ] 
-    - [ ]
+## Whiteboard Item: Sticky Note
+* As a logged in user, I want to be able to create a sticky note for my whiteboard so that we can keep track of the babysitter's number.
+    - [ ] A link/button appears on the fly-out menu on the home page
+    - [ ] When clicking the link/button, an additional flyout-menu will appear with a link/button to add a sticky note
+    - [ ] When clicking the link/button, all the fly-out menus will disappear and a sticky note will appear in the middle of the whiteboard.
+    - [ ] After refreshing the page, the sticky note stays where it was.
 
-* As a logged in user, I want to be able to move my post-it note around the whiteboard so that I can re-organize my whiteboard space.
-    - [ ] 
-    - [ ]
+* As a logged in user, I want to be able to move my sticky note around the whiteboard so that I can re-organize my whiteboard space.
+    - [ ] When clicking and dragging the sticky note, it will stay where it is placed on the whiteboard.
+    - [ ] After refreshing the page, the sticky note will still be where it was placed.
 
-* As a logged in user, I want to be able to update my post-it note so that I can add relevant information.
-    - [ ] 
-    - [ ]
+* As a logged in user, I want to be able to update my sticky note so that I can add relevant information.
+    - [ ] A link/button appears on the sticky note when the mouse hovers over it
+    - [ ] When clicking the link/button, the text of the sticky note becomes editable
+    - [ ] After pressing enter or clicking away, the text of the sticky note is updated
+    - [ ] After refreshing the page, the sticky note's text will still be udpated.
 
-* As a logged in user, I want to be able to delete my post-it note when we don't need it anymore.
-    - [ ] 
-    - [ ]
+* As a logged in user, I want to be able to delete my sticky note when we don't need it anymore.
+    - [ ] A link/button appears on the sticky note when the mouse hovers over it
+    - [ ] When clicking the link/button, a confirmation button will appear
+    - [ ] After confirming, the sticky note will disappear
+    - [ ] After refreshing, the sticky note will still be gone
 
 ## Whiteboard Item: To-Do List
 * As a logged in user, I want to be able to create a to-do list for my whiteboard so that we can keep track today's household chores.
