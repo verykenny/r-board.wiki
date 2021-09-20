@@ -6,7 +6,7 @@
       user: {
          id: 1,
          name: 'Demo',
-         profileImgUrl: "url.here"
+         email: 'demo@aa.io'
       }
    },
    loading: false,
