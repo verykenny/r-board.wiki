@@ -14,8 +14,8 @@
 
 ## Add/Join Whiteboard
 * Logged in users can invite other users to their whiteboard.
-* Logged in users can accept invites to whiteboards managed by other users.
-* Logged in users can view and update items on whiteboards managed by others if they have accepted their invitation.
+* Logged in users can request to join whiteboards managed by other users.
+* Logged in users can view and update items on whiteboards managed by others if they have accepted their invitation/request.
 
 ## Check-ins/Reviews
 * Logged in users can check-in at a store where they are eating poutine.
