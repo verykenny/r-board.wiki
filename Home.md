@@ -17,5 +17,5 @@ API routes that return JSON and that will be used by the frontend routes for acc
 ## [Front End Routes](https://github.com/verykenny/r-board/wiki)
 Routes that return an HTML page that the user can interact with
 
-## [Wireframes](https://github.com/verykenny/r-board/wiki)
+## [Wireframes](https://github.com/verykenny/r-board/wiki/Wireframes)
 Wireframe guidance for website design
