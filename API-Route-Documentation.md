@@ -57,22 +57,22 @@ Update a sticky note
 * `DELETE /api/sticky_notes/:stickyNoteId`
 Delete a sticky note
 
-#ToDoLists
+## ToDoLists
 * `POST /api/todo_lists`
 Create a todo list
 
 * `PATCH /api/todo_lists/:todoListId`
 Update a todo list
 
-# `DELETE /api/todo_lists/:todoListId`
+* `DELETE /api/todo_lists/:todoListId`
 Delete a todo list
 
-# ToDoList Items
+## ToDoList Items
 * `POST /api/todo_list_items`
 Create a todo list items
 
 * `PATCH /api/todo_list_items/:todoListItemId`
 Update a todo list items
 
-# `DELETE /api/todo_list_items/:todoListItemId`
+* `DELETE /api/todo_list_items/:todoListItemId`
 Delete a todo list items
