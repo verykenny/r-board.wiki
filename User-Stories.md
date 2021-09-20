@@ -83,6 +83,7 @@
     - [ ] A link/button appears on the fly-out menu next to the name of the whiteboard on the home page
     - [ ] When clicking the link/button, a confirmation button will appear.the name of the whiteboard will disappear from the list of whiteboards on the fly-out menu
     - [ ] After confirming, the name of the whiteboard will disappear from the list of whiteboards on the fly-out menu
+    - [ ] If the user owns the whiteboard, they will not see the option to leave it, only to delete it.
 
 
 ## Whiteboard Item: Sticky Note
