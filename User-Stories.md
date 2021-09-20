@@ -77,6 +77,7 @@
     - [ ] After clicking the button to remove them, a confirmation button will appear.
     - [ ] After confirming, the user will disappear
     - [ ] The user who was removed will no longer see the name of the board on their list of whiteboards
+    - [ ] If a user does not own the whiteboard, they will not see the option to remove access
 
 * As a logged in user, I want to be able to leave a whiteboard so that I no longer see it on my list of whiteboards.
     - [ ] A link/button appears on the fly-out menu next to the name of the whiteboard on the home page
