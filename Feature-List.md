@@ -3,39 +3,39 @@
 ## General User Features
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Unregistered users are unable to use certain features without logging in:
-    * Check-in
-    * Leave comments or ratings
-* Logged in users are directed to the last page they were on when prompted to login.
-* Logged out users are directed the home page.
+* Unregistered users are unable to use any features without logging in or using the demo log in.
+* Logged in users are directed to home page with fly-out navigation and the view of their whiteboard.
+* Logged out users are directed the splash page.
 
-## Poutine Dishes
-* Users are able to view top-rated poutine dishes.
-* Users can see other user's check-ins for a particular poutine dish.
-* Users are able to see view a list of top rated poutine dishes.
+## Whiteboards
+* Logged in users are able to create a whiteboard to add items to.
+* Logged in users are able to edit a whiteboard (background/name).
+* Logged in users are able to delete a whiteboard.
 
-## Stores
-* Logged in users can add their store to the site and manage it.
-* Users who manage a store are able to add/edit/delete poutine dishes associated with their store.
-* Users are able to view stores.
-* Users are able to see a list of poutine dishes that a store serves.
+## Add/Join Whiteboard
+* Logged in users can invite other users to their whiteboard.
+* Logged in users can accept invites to whiteboards managed by other users.
+* Logged in users can view and update items on whiteboards managed by others if they have accepted their invitation.
 
 ## Check-ins/Reviews
 * Logged in users can check-in at a store where they are eating poutine.
 * When users check-in, they can rate and leave comments on the poutine dish they had.
 
-## Review Feed
-* Users can view recent check-ins and reviews.
+## Whiteboard Item: Post-It
+* Users can create and add a post-it to one of their whiteboards.
+* Users can update a post-it on one of their whiteboards.
+* Users can delete a post-it from one of their whiteboards.
 
-## Profile
-* Logged in users can view their recent check-ins.
-* Logged in users can edit/delete their check-ins.
-
-
+## Whiteboard Item: To-Do List
+* Users can create and add a to-do list to one of their whiteboards.
+* Users can update a to-do list on one of their whiteboards.
+* Users can delete a to-do list from one of their whiteboards.
 
 ## Hosting on Heroku
 * Production version hosted on Heroku.
 
 ## Bonus
 * Magnets (rewards/badges)
+* Reminders
+* Bills
 
