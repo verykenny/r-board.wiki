@@ -9,20 +9,16 @@ User log in
 * `DELETE /api/session`
 User log out
 
+
+## General User Routes
 * `POST /api/users`
 User sign up
-
-* `GET /api/users/:id`
-Get user whiteboards
 
 * `GET /api/users/:id/boards`
 Get user whiteboards
 
 * `POST /api/users/:userId/board/:boardId`
 Add user to board as a BoardUser item
-
-
-
 
 
 ## Boards
@@ -34,8 +30,6 @@ Update existing board
 
 * `DELETE /api/boards/:boardId`
 Delete existing board
-
-
 
 
 
