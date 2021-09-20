@@ -7,7 +7,7 @@
     - [ ] If, after clicking a confirmation button, the data the user provided is successfully validated, the user is redirected to their new home page.
     - [ ] When refreshing the page, or traveling to other pages, the user stays logged in.
 
-* As a user, I want to be able to log in via a login form so I can add a post-it to my household whiteboard.
+* As a user, I want to be able to log in via a login form so I can add a sticky note to my household whiteboard.
     - [ ] A form appears on the splash page for login
     - [ ] User is able to enter their username and password
     - [ ] If, after clicking a confirmation button, the data the user provided is successfully validated, the user is redirected to their home page.
@@ -20,26 +20,32 @@
 
 * As a logged in user, I want an easy to find button that will allow me to log out so that nobody else can use my account on this machine.
     - [ ] A link/button appears on the fly-out menu on the home page for log out.
-    - [ ] When clicking this button, the session ends and the user is logged out.
+    - [ ] When clicking this link/button, the session ends and the user is logged out.
     - [ ] When refreshing the page, or traveling to other pages, the user stays logged out.
 
 
 ## Whiteboards
 * As a logged in user, I want to be able to create a new whiteboard so I can keep track of reminders.
-    - [ ] 
-    - [ ]
+    - [ ] A link/button appears on the fly-out menu on the home page to create a new whiteboard
+    - [ ] When clicking the link/button, a new link for the whiteboard named 'Home' is added to their list of whiteboards on the fly-out menu
+    - [ ] This link is clickable and will render a view of a new whiteboard with default setup
 
 * As a logged in user, I want to be able to update the name of my whiteboard so I can easily keep track of what is on it.
-    - [ ] 
-    - [ ]
+    - [ ] A link/button appears next to the name of my whiteboard on the fly-out menu on the home page
+    - [ ] When clicking the link/button, the name of the whiteboard will become editable
+    - [ ] If, after editing the name and hitting enter or clicking away from the edit space, the data is validated, the name of the whiteboard is updated on the fly-out menu on the home page
+    - [ ] After refreshing the page, the name of the whiteboard remains updated
 
 * As a logged in user, I want to be able to update the background of my whiteboard so I can make it more representative of what I'm using it for.
-    - [ ] 
-    - [ ]
+    - [ ] A link/button appears next to the name of my whiteboard on the fly-out menu on the home page
+    - [ ] When clicking the link/button, an additional flyout-menu will appear with options for backgrounds
+    - [ ] After selecting an option and pressing the submit button, the additional fly-out menu will disappear and the background of the whiteboard will update
+    - [ ] After refreshing the page, the background of the whiteboard remains updated
 
 * As a logged in user, I want to be able to delete my whiteboard when I don't need it anymore.
-    - [ ] 
-    - [ ]
+    - [ ] A link/button appears next to the name of my whiteboard on the fly-out menu on the home page
+    - [ ] When clicking the link/button, an additional flyout-menu will appear with a prompt to confirm deletion
+    - [ ] After confirming, the additional fly-out menu will disappear and the name of the whiteboard will be removed from the list of names of whiteboards on the fly-out menu.
 
 ## Add/Join Whiteboard
 * As a logged in user, I want to be able to search for my family and add them to my whiteboard so they can see notes I make for us.
