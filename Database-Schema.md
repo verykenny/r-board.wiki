@@ -59,4 +59,4 @@
 
 
 # Image
-![r-board database schema](https://github.com/verykenny/r-board/blob/main/planning/r-board.png?raw=true)
+![r-board database schema](https://github.com/verykenny/r-board/blob/main/planning/r-board.png)
