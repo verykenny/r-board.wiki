@@ -70,6 +70,19 @@
     - [ ] If the request is approved, the user whose information was on the request will see the name of the board from the request on their list of whiteboards
     - [ ] If the request is denied, the user whose information was on the request will see no changes.
 
+* As a logged in user, I want to be able to see users who can access my whiteboard so that I can deny access for old roommates.
+    - [ ] A link/button appears on the fly-out menu next to the name of the whiteboard on the home page
+    - [ ] When clicking the link/button, an additional flyout-menu will appear with a list of users with access to that whiteboard
+    - [ ] Each user will have the option to remove them
+    - [ ] After clicking the button to remove them, a confirmation button will appear.
+    - [ ] After confirming, the user will disappear
+    - [ ] The user who was removed will no longer see the name of the board on their list of whiteboards
+
+* As a logged in user, I want to be able to leave a whiteboard so that I no longer see it on my list of whiteboards.
+    - [ ] A link/button appears on the fly-out menu next to the name of the whiteboard on the home page
+    - [ ] When clicking the link/button, a confirmation button will appear.the name of the whiteboard will disappear from the list of whiteboards on the fly-out menu
+    - [ ] After confirming, the name of the whiteboard will disappear from the list of whiteboards on the fly-out menu
+
 
 ## Whiteboard Item: Sticky Note
 * As a logged in user, I want to be able to create a sticky note for my whiteboard so that we can keep track of the babysitter's number.
