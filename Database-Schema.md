@@ -23,6 +23,7 @@
 | userId       | integer   | not null     |
 | boardId      | integer   | not null     |
 | owner        | boolean   | not null     |
+| verified     | boolean   | not null     |
  * `userId` references `Users` table
  * `boardId` references `Boards` table
 
