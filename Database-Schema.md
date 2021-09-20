@@ -33,6 +33,8 @@
 | boardId      | integer   | not null     |
 | content      | text      |              |
 | createdAt    | timestamp | not null     |
+| xPos         | integer   | not null     |
+| yPos         | integer   | not null     |
  * `boardId` references `Boards` table
 
 ## ToDoLists 
@@ -42,6 +44,8 @@
 | boardId      | integer   | not null     |
 | name         | string    |              |
 | createdAt    | timestamp | not null     |
+| xPos         | integer   | not null     |
+| yPos         | integer   | not null     |
  * `boardId` references `Boards` table
 
 ## ToDoListItems 
