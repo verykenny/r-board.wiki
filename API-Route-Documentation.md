@@ -73,6 +73,3 @@ Create a todo list item
 
 * `PATCH /api/todo_list_items/:todoListItemId`
 Update a todo list item
-
-* `DELETE /api/todo_list_items/:todoListItemId`
-Delete a todo list item
