@@ -52,7 +52,7 @@ Delete the BoardUser item
 Create a sticky note
 
 * `PATCH /api/sticky_notes/:stickyNoteId`
-Update a sticky note
+Update content or position of a sticky note
 
 * `DELETE /api/sticky_notes/:stickyNoteId`
 Delete a sticky note
@@ -62,7 +62,7 @@ Delete a sticky note
 Create a todo list
 
 * `PATCH /api/todo_lists/:todoListId`
-Update a todo list
+Update name or position of a todo list
 
 * `DELETE /api/todo_lists/:todoListId`
 Delete a todo list
@@ -72,4 +72,4 @@ Delete a todo list
 Create a todo list item
 
 * `PATCH /api/todo_list_items/:todoListItemId`
-Update a todo list item
+Update completed state of a todo list item
