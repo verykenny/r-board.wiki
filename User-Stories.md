@@ -24,3 +24,6 @@
     - [ ] When refreshing the page, or traveling to other pages, the user stays logged out.
 
 
+## Whiteboards
+* As a logged in user,
+    - [ ]
