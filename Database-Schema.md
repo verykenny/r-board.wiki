@@ -1,3 +1,4 @@
+# Tables
 ## Users
 | Column Name    | Data type | Details          |
 |-----------------|-----------|------------------|
@@ -52,4 +53,6 @@
 | completed    | boolean   | not null     |
  * `todoListId` references `ToDoLists` table
 
+
+# Image
 ![r-board database schema](https://github.com/verykenny/r-board/blob/main/planning/r-board.png?raw=true)
