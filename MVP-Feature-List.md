@@ -17,10 +17,6 @@
 * Logged in users can request to join whiteboards managed by other users.
 * Logged in users can view and update items on whiteboards managed by others if they have accepted their invitation/request.
 
-## Check-ins/Reviews
-* Logged in users can check-in at a store where they are eating poutine.
-* When users check-in, they can rate and leave comments on the poutine dish they had.
-
 ## Whiteboard Item: Post-It
 * Users can create and add a post-it to one of their whiteboards.
 * Users can update a post-it on one of their whiteboards.
