@@ -69,9 +69,11 @@ Update name or position of a todo list
 * `DELETE /api/todo_lists/:todoListId`
 Delete a todo list
 
-## ToDoList Items
-* `POST /api/todo_list_items`
+* `POST /api/todo_lists/:todoListId/todo_list_items`
 Create a todo list item
+
+## ToDoList Items
+
 
 * `PATCH /api/todo_list_items/:todoListItemId`
 Update completed state of a todo list item
