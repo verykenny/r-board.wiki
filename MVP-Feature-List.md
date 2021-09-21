@@ -12,15 +12,16 @@
 * Logged in users are able to edit a whiteboard (background/name).
 * Logged in users are able to delete a whiteboard.
 
-## Whiteboard Item: Sticky Note
-* Users can create and add a post-it to one of their whiteboards.
-* Users can update a post-it on one of their whiteboards.
-* Users can delete a post-it from one of their whiteboards.
 
 ## Whiteboard Item: To-Do List
 * Users can create and add a to-do list to one of their whiteboards.
 * Users can update a to-do list on one of their whiteboards.
 * Users can delete a to-do list from one of their whiteboards.
+
+## Whiteboard Item: Sticky Note
+* Users can create and add a post-it to one of their whiteboards.
+* Users can update a post-it on one of their whiteboards.
+* Users can delete a post-it from one of their whiteboards.
 
 ## Add/Join Whiteboard
 * Logged in users can invite other users to their whiteboard.
