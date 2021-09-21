@@ -13,7 +13,7 @@ https://balsamiq.cloud/suvajm0/pctkhnc/r2278
 ## `Navigation Base`
 ![navigation base](https://github.com/verykenny/r-board/blob/main/planning/nav-base.png?raw=true)
 
-# `Navigation Background`
+## `Navigation Background`
 ![navigation background](https://github.com/verykenny/r-board/blob/main/planning/nav-background.png?raw=true)
 
 ## `Navigation Search`
