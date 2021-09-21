@@ -29,7 +29,7 @@ Get all board items (sticky notes/todo lists) for a board
 Create new board
 
 * `PUT /api/boards/:boardId`
-Update name or background of existing board
+Update name and/or background of existing board
 
 * `DELETE /api/boards/:boardId`
 Delete existing board
