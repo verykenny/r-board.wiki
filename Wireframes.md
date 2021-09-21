@@ -4,7 +4,7 @@ https://balsamiq.cloud/suvajm0/pctkhnc/r2278
 
 
 
-# `/` Splash page with login/signup modal and info on app. Screenshot of app or a whiteboard.
+# `/`
 ![/](https://github.com/verykenny/r-board/blob/main/planning/splash-page.png?raw=true)
 
 # `/home`
