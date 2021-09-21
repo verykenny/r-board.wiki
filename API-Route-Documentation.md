@@ -34,6 +34,9 @@ Update name and/or background of existing board
 * `DELETE /api/boards/:boardId`
 Delete existing board
 
+* `POST /api/boards/:boardId/todo_lists`
+Create a todo list
+
 
 
 ## BoardUsers
@@ -58,8 +61,7 @@ Update content or position of a sticky note
 Delete a sticky note
 
 ## ToDoLists
-* `POST /api/todo_lists`
-Create a todo list
+
 
 * `PUT /api/todo_lists/:todoListId`
 Update name or position of a todo list
