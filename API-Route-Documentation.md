@@ -75,5 +75,5 @@ Create a todo list item
 ## ToDoList Items
 
 
-* `PATCH /api/todo_list_items/:todoListItemId`
+* `PUT /api/todo_list_items/:todoListItemId`
 Update completed state of a todo list item
