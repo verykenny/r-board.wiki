@@ -28,7 +28,7 @@ Get all board items (sticky notes/todo lists) for a board
 * `POST /api/boards`
 Create new board
 
-* `PATCH /api/boards/:boardId`
+* `PUT /api/boards/:boardId`
 Update name or background of existing board
 
 * `DELETE /api/boards/:boardId`
