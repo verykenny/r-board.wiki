@@ -61,7 +61,7 @@ Delete a sticky note
 * `POST /api/todo_lists`
 Create a todo list
 
-* `PATCH /api/todo_lists/:todoListId`
+* `PUT /api/todo_lists/:todoListId`
 Update name or position of a todo list
 
 * `DELETE /api/todo_lists/:todoListId`
