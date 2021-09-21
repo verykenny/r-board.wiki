@@ -28,14 +28,14 @@
  * `boardId` references `Boards` table
 
 ## StickyNotes 
-|  Column Name | Data Type | Details      |
-|--------------|-----------|--------------|
-| id           | integer   | not null, pk |
-| boardId      | integer   | not null     |
-| content      | text      |              |
-| createdAt    | timestamp | not null     |
-| xPos         | integer   | not null     |
-| yPos         | integer   | not null     |
+|  Column Name | Data Type   | Details      |
+|--------------|-------------|--------------|
+| id           | integer     | not null, pk |
+| boardId      | integer     | not null     |
+| content      | string(250) |              |
+| createdAt    | timestamp   | not null     |
+| xPos         | integer     | not null     |
+| yPos         | integer     | not null     |
  * `boardId` references `Boards` table
 
 ## ToDoLists 
@@ -43,7 +43,7 @@
 |--------------|-----------|--------------|
 | id           | integer   | not null, pk |
 | boardId      | integer   | not null     |
-| name         | string    |              |
+| name         | string(25)|              |
 | createdAt    | timestamp | not null     |
 | xPos         | integer   | not null     |
 | yPos         | integer   | not null     |
@@ -54,7 +54,7 @@
 |--------------|-----------|--------------|
 | id           | integer   | not null, pk |
 | todoListId   | integer   | not null     |
-| content      | text      | not null     |
+| content      | string(50)| not null     |
 | completed    | boolean   | not null     |
  * `todoListId` references `ToDoLists` table
 
