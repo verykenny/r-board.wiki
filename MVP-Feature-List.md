@@ -23,7 +23,7 @@
 * Users can update a post-it on one of their whiteboards.
 * Users can delete a post-it from one of their whiteboards.
 
-## Add/Join Whiteboard
+## Invite to/Join Whiteboard
 * Logged in users can invite other users to their whiteboard.
 * Logged in users can request to join whiteboards managed by other users.
 * Logged in users can view and update items on whiteboards managed by others if they have accepted their invitation/request.
