@@ -53,7 +53,7 @@ Delete the BoardUser item
 
 
 ## StickyNotes
-* `PATCH /api/sticky_notes/:stickyNoteId`
+* `PUT /api/sticky_notes/:stickyNoteId`
 Update content or position of a sticky note
 
 * `DELETE /api/sticky_notes/:stickyNoteId`
