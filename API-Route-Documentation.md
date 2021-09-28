@@ -37,6 +37,8 @@ Delete existing board
 * `POST /api/boards/:boardId/todo_lists`
 Create a todo list
 
+* `POST /api/boards/:boardId/sticky_notes`
+Create a sticky note
 
 
 ## BoardUsers
@@ -51,9 +53,6 @@ Delete the BoardUser item
 
 
 ## StickyNotes
-* `POST /api/sticky_notes`
-Create a sticky note
-
 * `PATCH /api/sticky_notes/:stickyNoteId`
 Update content or position of a sticky note
 
