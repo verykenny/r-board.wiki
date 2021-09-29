@@ -20,9 +20,6 @@ Get user whiteboards
 * `POST /api/users/:userId/boards/:boardId`
 Add user access to board as a BoardUser item
 
-* `PUT /api/users/:userId/boards/:boardId`
-Update user access to board as a BoardUser item
-
 
 ## Boards
 * `GET /api/boards/:boardId`
@@ -48,10 +45,10 @@ Create a sticky note
 * `GET /api/board_users/users/:userId`
 Get list of BoardUser items for the user's boards
 
-* `PATCH /api/board_users/:boardUserId`
+* `PATCH /api/board_users/users/:userId/boards/:boardsId`
 Update verified state or owner of the BoardUser item
 
-* `DELETE /api/board_users/:boardUserId`
+* `DELETE /api/board_users/users/:userId/boards/:boardsId`
 Delete the BoardUser item
 
 
