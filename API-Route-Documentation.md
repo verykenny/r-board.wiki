@@ -45,7 +45,7 @@ Create a sticky note
 * `GET /api/board_users/users/:userId/boards/:boardsId`
 Get list of BoardUser items for the user board
 
-* `PATCH /api/board_users/users/:userId/boards/:boardsId`
+* `PUT /api/board_users/users/:userId/boards/:boardsId`
 Update verified state or owner of the BoardUser item
 
 * `DELETE /api/board_users/users/:userId/boards/:boardsId`
