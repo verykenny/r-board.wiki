@@ -42,8 +42,8 @@ Create a sticky note
 
 
 ## BoardUsers
-* `GET /api/board_users/users/:userId`
-Get list of BoardUser items for the user's boards
+* `GET /api/board_users/users/:userId/boards/:boardsId`
+Get list of BoardUser items for the user board
 
 * `PATCH /api/board_users/users/:userId/boards/:boardsId`
 Update verified state or owner of the BoardUser item
