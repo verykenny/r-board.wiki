@@ -17,7 +17,7 @@ User sign up
 * `GET /api/users/:id/boards`
 Get user whiteboards
 
-* `POST /api/users/:userId/board/:boardId`
+* `POST /api/users/:userId/boards/:boardId`
 Add user to board as a BoardUser item
 
 
